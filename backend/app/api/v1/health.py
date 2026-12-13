@@ -1,7 +1,5 @@
 """GET /api/v1/health —— 两端连通性聚合。"""
 
-from __future__ import annotations
-
 import logging
 import os
 import time

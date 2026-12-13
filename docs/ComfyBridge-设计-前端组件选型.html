@@ -80,7 +80,7 @@
     <table>
       <thead><tr><th style="width:18%">领域</th><th style="width:24%">选择</th><th style="width:28%">主要备选</th><th>一句话理由</th></tr></thead>
       <tbody>
-        <tr><td>UI 组件库</td><td><strong>Ant Design 5</strong></td><td>shadcn/ui+Tailwind、Semi、Arco、MUI</td><td>密集表格/表单/抽屉开箱即用，单人开发速度第一</td></tr>
+        <tr><td>UI 组件库</td><td><strong>Ant Design 6</strong></td><td>shadcn/ui+Tailwind、Semi、Arco、MUI</td><td>密集表格/表单/抽屉开箱即用，单人开发速度第一</td></tr>
         <tr><td>样式方案</td><td><strong>AntD Token + CSS Modules</strong></td><td>Tailwind、styled-components</td><td>AntD 覆盖 95% 场景，不为剩下 5% 引心智负担</td></tr>
         <tr><td>服务端状态</td><td><strong>TanStack Query v5</strong></td><td>SWR、RTK Query</td><td>缓存/失效/重试标准答案，配合 SSE invalidate</td></tr>
         <tr><td>客户端状态</td><td><strong>zustand</strong></td><td>jotai、Redux Toolkit</td><td>轻量单 store；本应用客户端状态很少（实时流+UI 偏好）</td></tr>
@@ -107,12 +107,12 @@
   <h2>2 关键决策</h2>
 
   <div class="card">
-    <h3>2.1 UI 库：Ant Design 5（并明确不用 Tailwind）</h3>
+    <h3>2.1 UI 库：Ant Design 6（并明确不用 Tailwind）</h3>
     <ul class="tight">
       <li><strong>场景匹配</strong>：本项目是"密集表格 + 多抽屉 + 分区表单"的控制台，AntD 的 Table/Form/Drawer/Steps/Tabs 是精确命中；shadcn/ui 这类 headless 方案需要逐个自己拼装，工作量约 3 倍，单人项目不划算。</li>
       <li><strong>为什么不用 Tailwind</strong>：AntD 组件 + design token 覆盖几乎全部样式需求；Tailwind 与 AntD 的预设类混用易冲突，剩余的布局缝隙用 CSS Modules 补齐即可。</li>
       <li><strong>代价与接受度</strong>：包体积比轻量库大（按需加载后首屏约 +300KB 级），本地工具不在意；主题定制走 <code>ConfigProvider theme.token</code>（主色 <code>#4f5be8</code>、<code>zh_CN</code>、紧凑密度），不做深度视觉定制。</li>
-      <li><strong>版本</strong>：React 18 + antd 5.x（React 19 虽有兼容层，保守选稳定组合）。</li>
+      <li><strong>版本</strong>：React 19 + antd 6.x（与生产仓库 ModalApp 同一组合）。</li>
     </ul>
   </div>
 
@@ -141,7 +141,7 @@
   <div class="card">
     <h3>2.4 表格与表单</h3>
     <ul class="tight">
-      <li><strong>日志列表</strong>：AntD Table 受控分页（默认 50 行/页）+ 筛选栏 + 实时开关；若切换"无限滚动"模式用 AntD 5.9+ 的 <code>virtual</code> 属性，不引入 TanStack Table。</li>
+      <li><strong>日志列表</strong>：AntD Table 受控分页（默认 50 行/页）+ 筛选栏 + 实时开关；若切换"无限滚动"模式用 AntD 6 的 <code>virtual</code> 属性，不引入 TanStack Table。</li>
       <li><strong>差异矩阵（DiffMatrix）</strong>：AntD Table + 自定义单元格（两端 ✓/✗ 图标、构建中 Badge），分组行用 <code>rowSpan</code> 或树形 children。</li>
       <li><strong>条件构建器（RuleBuilder）</strong>：AntD Form + <code>Form.List</code> 动态行；node/model 选择器的选项来自差异缓存与卷清单接口，不引入树形级联组件（Select mode="multiple" 够用）。</li>
       <li><strong>校验策略</strong>：前端只做 UX 级校验（必填/格式），业务校验真相在后端 pydantic——避免两套规则漂移。</li>
@@ -213,7 +213,7 @@
         <tr><td>Monaco Editor</td><td>只读查看 JSON/YAML，5MB 级编辑器无必要</td></tr>
         <tr><td>gantt / 日历库</td><td>六阶段甘特纯 CSS 实现</td></tr>
         <tr><td>Storybook</td><td>单人项目 ROI 低；以 Playwright e2e + 页面内 demo 状态代替</td></tr>
-        <tr><td>moment</td><td>AntD 5 已内置 dayjs</td></tr>
+        <tr><td>moment</td><td>AntD 6 已内置 dayjs</td></tr>
         <tr><td>socket.io / 原生 WS（前端）</td><td>实时通道统一 SSE（WS 中继在后端内部，浏览器不接触）</td></tr>
       </tbody>
     </table>

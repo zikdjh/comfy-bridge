@@ -4,19 +4,19 @@ It never launches local inference and never submits a cloud job: the first
 payload is invalid, while the second is stopped at the privacy confirmation.
 """
 
-from __future__ import annotations
-
 import json
+import os
 from pathlib import Path
 
 import httpx
 
 
 BASE = "http://127.0.0.1:18189"
-EVIDENCE = Path(
-    r"C:\Users\z2351\.codex\visualizations\2026\10\15\01a13d51-a08d-7370-85c3-888b64255c42"
-    r"\ego\comfy-bridge-web-20261018\header-privacy-probe.json"
-)
+# 路径口径：本文件在 backend/scripts/，parents[2] 即仓库根；证据目录可用 CB_EVIDENCE_DIR 覆盖。
+ROOT = Path(__file__).resolve().parents[2]
+EVIDENCE_DIR = Path(os.environ.get("CB_EVIDENCE_DIR") or ROOT / "tmp" / "web-fulltest-evidence")
+EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
+EVIDENCE = EVIDENCE_DIR / "header-privacy-probe.json"
 
 
 def main() -> None:

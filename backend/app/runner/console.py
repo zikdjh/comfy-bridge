@@ -8,8 +8,6 @@
 环形缓冲常驻内存（后端重启清空）；订阅者慢速消费时丢弃最旧行，不阻塞执行器。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 from collections import deque

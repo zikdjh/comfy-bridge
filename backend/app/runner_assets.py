@@ -5,8 +5,6 @@
 各模块的 runner 文件常量统一经此解析，禁止再手写 parents[N] 相对路径。
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 
 _APP_DIR = Path(__file__).resolve().parent

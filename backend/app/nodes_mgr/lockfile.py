@@ -9,8 +9,6 @@
 - 重建失败回滚：backup_and_write 返回旧内容，调用方在 deploy 失败时 restore。
 """
 
-from __future__ import annotations
-
 import json
 from datetime import UTC, datetime
 from pathlib import Path

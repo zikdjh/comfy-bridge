@@ -4,8 +4,6 @@
 上游版本演进时只改这里。
 """
 
-from __future__ import annotations
-
 import time
 
 import httpx

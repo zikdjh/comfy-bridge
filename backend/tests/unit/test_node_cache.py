@@ -3,8 +3,6 @@
 端点级测试全部假 IO（扫描/卷清单/object_info），不打真实 Modal 与本地 ComfyUI。
 """
 
-from __future__ import annotations
-
 import time
 from types import SimpleNamespace
 

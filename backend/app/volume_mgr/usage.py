@@ -7,8 +7,6 @@
 - 阈值：总用量 ≥512GiB 标黄（接近额度），≥1024GiB 标红（超出免费额度）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import time
 from typing import Any

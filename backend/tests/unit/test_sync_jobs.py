@@ -3,8 +3,6 @@
 端点级测试用假 runner 与假 IO，不打真实 Modal。
 """
 
-from __future__ import annotations
-
 import asyncio
 import shutil
 import uuid

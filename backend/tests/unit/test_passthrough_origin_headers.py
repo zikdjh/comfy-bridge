@@ -1,7 +1,5 @@
 """透传请求头改写：Origin/Referer 必须指向上游，否则 ComfyUI origin_only 403。"""
 
-from __future__ import annotations
-
 from fastapi import Request
 
 from app.core.config import AppConfig, LocalConfig

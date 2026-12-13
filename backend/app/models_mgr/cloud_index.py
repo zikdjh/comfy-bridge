@@ -6,8 +6,6 @@
 - CLI 列举是子进程调用，按分类并发执行；单分类失败不影响其余分类
 """
 
-from __future__ import annotations
-
 import asyncio
 import logging
 import time

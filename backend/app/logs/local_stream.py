@@ -14,8 +14,6 @@
 条目统一归一化为 {"t": iso时间, "m": 去ANSI纯文本, "level": debug|detail|info|warning|error|critical}。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import json

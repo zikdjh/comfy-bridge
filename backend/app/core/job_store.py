@@ -7,8 +7,6 @@
 长时间运行后内存快照与数据库分叉。
 """
 
-from __future__ import annotations
-
 import copy
 import json
 import logging

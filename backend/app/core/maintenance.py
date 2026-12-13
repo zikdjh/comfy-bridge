@@ -5,8 +5,6 @@
 启动在打开任何数据库连接前应用。该边界避免 Windows 文件锁和 WAL 半写状态。
 """
 
-from __future__ import annotations
-
 import hashlib
 import json
 import logging

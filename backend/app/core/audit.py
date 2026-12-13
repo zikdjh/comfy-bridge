@@ -8,8 +8,6 @@
 写入失败只记 logger，绝不因为审计问题阻断请求。
 """
 
-from __future__ import annotations
-
 import json
 import logging
 import os

@@ -4,8 +4,6 @@
 响应 p50/p95；对照组 audit 关闭。p95 差值 < 20ms 视为「不拖累」。
 """
 
-from __future__ import annotations
-
 import os
 from concurrent.futures import ThreadPoolExecutor
 

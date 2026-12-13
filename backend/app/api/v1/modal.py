@@ -1,7 +1,5 @@
 """Modal 通道操作：预热（按需唤醒冷启动的 web_server 容器）。"""
 
-from __future__ import annotations
-
 import time
 
 import httpx

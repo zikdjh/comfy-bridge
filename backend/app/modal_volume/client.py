@@ -16,8 +16,6 @@ SDK 操作（modal 1.5.x 实测）：
 CLI 契约仍保留的部分：deploy、modal run 流式作业、container 管理等继续走子进程。
 """
 
-from __future__ import annotations
-
 import asyncio
 import logging
 import os

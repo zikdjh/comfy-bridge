@@ -1,5 +1,3 @@
-from __future__ import annotations
-
 from starlette.requests import Request
 
 from app.api.v1 import health

@@ -1,8 +1,6 @@
 
 """模型删除保护：路径识别、引用扫描、回收站与 API 边界。"""
 
-from __future__ import annotations
-
 import json
 from datetime import UTC, datetime
 from pathlib import Path

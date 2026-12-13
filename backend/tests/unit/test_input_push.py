@@ -4,8 +4,6 @@
 LoadImage 报 "Invalid image file: <name>"；必须先把文件写进容器自己的卷视图。
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 from types import SimpleNamespace
 

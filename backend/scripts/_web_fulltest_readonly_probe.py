@@ -4,8 +4,6 @@ No config, settings, workflow, node, volume, or upload mutation is performed.
 Real generation is also excluded; the probe records current Modal evidence only.
 """
 
-from __future__ import annotations
-
 import json
 import os
 import subprocess
@@ -19,10 +17,11 @@ import httpx
 BASE = "http://127.0.0.1:18189"
 FRONTEND = "http://localhost:15173"
 LOCAL_COMFY = "http://127.0.0.1:8188"
-EVIDENCE = Path(
-    r"C:\Users\z2351\.codex\visualizations\2026\10\15\01a13d51-a08d-7370-85c3-888b64255c42"
-    r"\ego\comfy-bridge-web-20261018\readonly-api-probe.json"
-)
+# 路径口径：本文件在 backend/scripts/，parents[2] 即仓库根；证据目录可用 CB_EVIDENCE_DIR 覆盖。
+ROOT = Path(__file__).resolve().parents[2]
+EVIDENCE_DIR = Path(os.environ.get("CB_EVIDENCE_DIR") or ROOT / "tmp" / "web-fulltest-evidence")
+EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
+EVIDENCE = EVIDENCE_DIR / "readonly-api-probe.json"
 
 
 def excerpt(response: httpx.Response) -> object:
@@ -89,7 +88,7 @@ def main() -> None:
         capture(client, cases, "API-007", "GET", "/api/v1/config/node-env")
         config_response = capture(client, cases, "API-008", "GET", "/api/v1/config")
         capture(client, cases, "API-010-valid", "POST", "/api/v1/config/validate-comfy",
-                json={"path": r"E:\JAVA\work\web\zc\modal\comfy-bridge\comfyui"})
+                json={"path": str(ROOT / "comfyui")})
         capture(client, cases, "API-010-invalid", "POST", "/api/v1/config/validate-comfy",
                 json={"path": "Z:\\definitely-no-such-comfyui-fulltest"})
         capture(client, cases, "API-011", "GET", "/api/v1/config/scan-comfy")

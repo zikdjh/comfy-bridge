@@ -1,7 +1,5 @@
 """队列合成（GET /queue）与 status 事件 queue_remaining 重写单测。"""
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import json

@@ -5,8 +5,6 @@
 桥接器的 WS 后，同一条 /history 立刻 200 返回中断条目。
 """
 
-from __future__ import annotations
-
 import asyncio
 from types import SimpleNamespace
 

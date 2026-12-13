@@ -11,8 +11,6 @@
   基线缺失或与两端都不同 → conflict（两端都改过/无基线可判，人工三选）
 """
 
-from __future__ import annotations
-
 PUSH = "push"
 PULL = "pull"
 KEEP_BOTH = "keep_both"

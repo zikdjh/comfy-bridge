@@ -15,8 +15,6 @@
 样式与 ComfyUI 暗色主题接近（z-index 低于弹窗），注入失败不影响页面其余功能。
 """
 
-from __future__ import annotations
-
 OVERLAY_SCRIPT = """
 <script>
 (function () {

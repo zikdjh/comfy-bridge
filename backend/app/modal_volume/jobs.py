@@ -6,8 +6,6 @@
 运行态收敛为 interrupted，不自动重放无法确认落卷结果的写操作。
 """
 
-from __future__ import annotations
-
 import asyncio
 import time
 import uuid

@@ -13,8 +13,6 @@
 未知取值一律按 off 处理（配置打错不改变历史行为）。
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 
 from ..core.config import model_dirs_resolved

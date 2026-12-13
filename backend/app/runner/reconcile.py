@@ -12,8 +12,6 @@
   error 注明「云端状态未确认」。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import logging

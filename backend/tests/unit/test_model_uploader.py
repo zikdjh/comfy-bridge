@@ -1,7 +1,5 @@
 """模型分块上传：会话持久化、断点、MD5 校验、落卷与恢复。"""
 
-from __future__ import annotations
-
 import hashlib
 import json
 from pathlib import Path

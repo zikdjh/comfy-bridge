@@ -7,8 +7,6 @@
 收敛为 interrupted，不自动重扫。
 """
 
-from __future__ import annotations
-
 import contextlib
 import ctypes
 import os

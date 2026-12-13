@@ -5,8 +5,6 @@
 自检：wheel 内必须含 app/static/index.html 与 app/_modal_runner/runner.py，缺失即失败。
 """
 
-from __future__ import annotations
-
 import argparse
 import shutil
 import subprocess

@@ -4,8 +4,6 @@ M1：新增浏览器套接字注册表（按 clientId），供 modal 执行通�
 （prompt_id 已映射回桥接 id）注入同会话的浏览器连接。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import json

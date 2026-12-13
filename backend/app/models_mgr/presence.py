@@ -4,8 +4,6 @@
 展平后按精确匹配判定（索引构建时已做双形态归一）。
 """
 
-from __future__ import annotations
-
 
 def _flat(index: dict[str, set[str]]) -> set[str]:
     if not index:

@@ -1,7 +1,5 @@
 """管理面鉴权边界（P0/P2-1）：回环识别、令牌读取、Basic/Bearer、Origin 校验与审计。"""
 
-from __future__ import annotations
-
 import base64
 import json
 

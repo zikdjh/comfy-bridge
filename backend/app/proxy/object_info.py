@@ -15,8 +15,6 @@ Modal 冷启动计费。schema 由节点页「对比云端 class_type」显式�
 记录与本地冲突的同名 class_type，供 /api/v1/nodes/diff 展示。
 """
 
-from __future__ import annotations
-
 import json
 import logging
 import time

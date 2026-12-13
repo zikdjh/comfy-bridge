@@ -8,8 +8,6 @@
 产物：backend/dist/ComfyBridge-<标签版本>-win64.zip（例如 beta.8）
 """
 
-from __future__ import annotations
-
 import argparse
 import os
 import shutil
@@ -226,7 +224,7 @@ def main() -> None:
         run([uv, "build"], cwd=BACKEND)
 
     wheel = latest_wheel()
-    wheel_ver = wheel_version(wheel.name)
+    wheel_version(wheel.name)
     tag_version = bundle_version()
     bundle_ver = tag_version.removeprefix("v")
     base = runtime_base()

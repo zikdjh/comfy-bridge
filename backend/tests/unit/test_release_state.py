@@ -1,7 +1,5 @@
 """可靠性 R3：版本迁移、升级前备份与启动自检。"""
 
-from __future__ import annotations
-
 import json
 import shutil
 import sqlite3

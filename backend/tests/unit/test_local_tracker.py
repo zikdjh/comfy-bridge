@@ -1,7 +1,5 @@
 """本地请求终态跟踪：没有浏览器 WS 也要从 /history 收敛到终态。"""
 
-from __future__ import annotations
-
 import asyncio
 
 import httpx

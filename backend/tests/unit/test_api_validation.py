@@ -1,7 +1,5 @@
 """管理 API 的请求体边界：保留路由预览的图直传兼容性，同时拒绝非法字段。"""
 
-from __future__ import annotations
-
 from types import SimpleNamespace
 
 from fastapi import FastAPI

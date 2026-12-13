@@ -4,10 +4,9 @@ Only cases with concrete evidence are marked pass or fail. All other cases
 remain todo. The output is a browser-importable record and a CSV summary.
 """
 
-from __future__ import annotations
-
 import csv
 import json
+import os
 import re
 from datetime import datetime
 from pathlib import Path
@@ -15,10 +14,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[2]
 PLAN = ROOT / "docs" / "ComfyBridge-过程-全量Web测试计划-20261018.html"
-EVIDENCE = Path(
-    r"C:\Users\z2351\.codex\visualizations\2026\10\15\01a13d51-a08d-7370-85c3-888b64255c42"
-    r"\ego\comfy-bridge-web-20261018"
-)
+# 证据目录同样相对仓库根；需要放别处时用 CB_EVIDENCE_DIR 覆盖。
+EVIDENCE = Path(os.environ.get("CB_EVIDENCE_DIR") or ROOT / "tmp" / "web-fulltest-evidence")
+EVIDENCE.mkdir(parents=True, exist_ok=True)
 
 
 def group_rows() -> list[tuple[str, str, list[list[str]]]]:

@@ -8,8 +8,6 @@ v1 边界：删除不传播——仅本地存在的文件会重新推回云端�
 工作流下次会「复活」；语义上对「云端卷被误清」是保护，对「故意删旧稿」需在本地删。
 """
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 import json

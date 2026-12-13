@@ -4,8 +4,6 @@
 配置目录，与解压目录解耦；覆盖安装程序文件不会丢失版本历史或备份。
 """
 
-from __future__ import annotations
-
 import json
 import os
 import re

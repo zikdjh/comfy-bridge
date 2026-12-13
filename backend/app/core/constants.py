@@ -1,7 +1,5 @@
 """桥接器共享常量：数据面接管端点、生图/视频分类节点表（规划文档 §2.1 / §3.1）。"""
 
-from __future__ import annotations
-
 # 图片类输出节点（判定「生图请求」）
 IMAGE_OUTPUT_NODES = {
     "SaveImage",

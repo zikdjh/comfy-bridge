@@ -10,8 +10,6 @@
 缓存：成功 120s、失败 20s（前端 30s 轮询）；任何异常转 ok=false + error 展示。
 """
 
-from __future__ import annotations
-
 import time
 from datetime import UTC, datetime
 

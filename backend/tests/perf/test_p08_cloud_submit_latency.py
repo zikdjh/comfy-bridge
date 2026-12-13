@@ -5,8 +5,6 @@
 executor.dispatch 打桩为立即成功，云端真实往返由 live smoke 覆盖。
 """
 
-from __future__ import annotations
-
 import json
 import statistics
 import time

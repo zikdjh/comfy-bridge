@@ -1,7 +1,5 @@
 """P1-4：/object_info 策略化合并、冲突诊断与缓存失效。"""
 
-from __future__ import annotations
-
 import httpx
 import pytest
 from fastapi import FastAPI, Request

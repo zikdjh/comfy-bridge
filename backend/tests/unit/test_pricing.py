@@ -1,7 +1,5 @@
 """Modal 资源每小时预估价：型号归一、多卡、CPU/内存拆分与未知型号降级。"""
 
-from __future__ import annotations
-
 import pytest
 
 from app.core import pricing

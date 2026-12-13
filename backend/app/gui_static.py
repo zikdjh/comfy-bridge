@@ -7,8 +7,6 @@
 仓库开发通常没有产物目录（GUI 走 Vite :15173），此时跳过挂载。
 """
 
-from __future__ import annotations
-
 from pathlib import Path
 
 from fastapi import FastAPI

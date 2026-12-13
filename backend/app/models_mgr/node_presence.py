@@ -8,8 +8,6 @@
 - 时间戳用 wall clock（time.time()）：持久化的新鲜度判定必须跨进程成立
 """
 
-from __future__ import annotations
-
 import asyncio
 import json
 import logging

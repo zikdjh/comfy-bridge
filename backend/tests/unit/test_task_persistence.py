@@ -1,7 +1,5 @@
 """部署与 ComfyUI 扫描任务的持久化、重启中断和终态墓碑。"""
 
-from __future__ import annotations
-
 import shutil
 import uuid
 from pathlib import Path

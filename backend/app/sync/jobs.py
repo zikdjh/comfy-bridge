@@ -13,8 +13,6 @@
 卷移动/URL 直下保持各自既有作业面不动。
 """
 
-from __future__ import annotations
-
 import asyncio
 import time
 import uuid

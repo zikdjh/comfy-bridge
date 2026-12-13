@@ -17,8 +17,6 @@ PUT  /api/v1/launch 保存两端追加启动参数到 ~/.comfybridge/config.toml
   POST /launch/modal/stop      停止云端运行中的容器（下次冷启动读取新参数）
 """
 
-from __future__ import annotations
-
 import asyncio
 import io
 import json

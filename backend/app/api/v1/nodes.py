@@ -25,8 +25,6 @@
 只能经镜像重建对齐（version/align）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import hashlib

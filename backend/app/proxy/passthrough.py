@@ -1,7 +1,5 @@
 """透明流式透传：未接管端点原样转发本地 ComfyUI（httpx 常驻连接，流式回写，兼容 SSE/大文件）。"""
 
-from __future__ import annotations
-
 from urllib.parse import urlsplit, urlunsplit
 
 import httpx

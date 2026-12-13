@@ -10,8 +10,6 @@
 - 移动合法性（存在性/自包含/同名冲突/结构目录保护）在 API 创建时校验。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import json

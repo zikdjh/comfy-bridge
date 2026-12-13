@@ -5,8 +5,6 @@ Modal 的 @app.function(gpu/cpu/memory) 只能在 deploy 时固化，因此本�
 get_settings / CONFIG_PATH 一律 patch，不读也不写真实的 ~/.comfybridge。
 """
 
-from __future__ import annotations
-
 import asyncio
 import importlib.util
 import tomllib

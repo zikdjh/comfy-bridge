@@ -7,8 +7,6 @@
 - POST /api/v1/modal-volume/jobs/{id}/cancel
 """
 
-from __future__ import annotations
-
 import asyncio
 from pathlib import Path
 

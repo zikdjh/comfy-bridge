@@ -12,8 +12,6 @@ deploy 非零退出/CLI 缺失时回滚锁与脚本与 pin；超时不回滚（�
 版本 pin 实际变更时挂 deploy 收尾回调，对齐历史（version_align.HISTORY_FILE）留痕。
 """
 
-from __future__ import annotations
-
 import asyncio
 
 from ..core.config import get_settings

@@ -16,8 +16,6 @@
 未设置 ``CB_LIVE_MODAL=1`` 时，云端提交用例会 skip，而不是失败或假通过。
 """
 
-from __future__ import annotations
-
 import time
 from pathlib import Path
 from typing import Any

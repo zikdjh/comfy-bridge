@@ -1,7 +1,5 @@
 """更新检查：版本比较语义与静默降级路径。"""
 
-from __future__ import annotations
-
 import json
 
 import pytest

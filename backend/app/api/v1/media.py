@@ -5,8 +5,6 @@
 文件本体经 /media/local/file 下发，path 参数限制在 output_dir 内以防目录穿越。
 """
 
-from __future__ import annotations
-
 import os
 
 from fastapi import APIRouter, HTTPException, Query

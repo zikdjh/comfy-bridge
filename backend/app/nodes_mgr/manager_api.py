@@ -12,8 +12,6 @@
 结果模块级缓存 5 分钟 + 单飞，避免清单页轮询反复拉全量注册表。
 """
 
-from __future__ import annotations
-
 import asyncio
 import re
 import time

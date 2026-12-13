@@ -1,7 +1,5 @@
 """提交前隐私确认（P2-5）：开关、确认头与 /prompt 拦截行为。"""
 
-from __future__ import annotations
-
 from typing import ClassVar
 
 import pytest

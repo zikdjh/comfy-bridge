@@ -1,7 +1,5 @@
 """请求日志 API：拦截层落库记录的查询（规划文档 §5 /api/requests）。"""
 
-from __future__ import annotations
-
 import asyncio
 import json
 

@@ -9,8 +9,6 @@
 在 diff 回显中一律掩码（红线），推拉仍使用真实值。
 """
 
-from __future__ import annotations
-
 import asyncio
 import json
 import tempfile

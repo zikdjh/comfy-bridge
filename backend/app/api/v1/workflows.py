@@ -10,8 +10,6 @@
                                 （节点类型计数 / 模型引用，UI 格式与 API 格式都能解析）
 """
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 import json

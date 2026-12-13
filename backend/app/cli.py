@@ -5,8 +5,6 @@
 ComfyUI 数据面仍在根路径（出图地址不变）。
 """
 
-from __future__ import annotations
-
 import argparse
 import os
 import sys

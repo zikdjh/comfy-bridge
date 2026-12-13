@@ -9,8 +9,6 @@ POST /api/v1/jobs/{id}/cancel  协作式取消（当前条目完成后停止）
 既有 API 面不变，不走这里。
 """
 
-from __future__ import annotations
-
 from fastapi import APIRouter, HTTPException, Query
 
 from ...sync import jobs

@@ -11,8 +11,6 @@
   冷启动请求最长等 startup_timeout=600s，故 HTTP 读超时放宽到 660s。
 """
 
-from __future__ import annotations
-
 import asyncio
 import logging
 import time

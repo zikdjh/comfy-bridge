@@ -1,7 +1,5 @@
 """gui_static 挂载与 SPA fallback（M4 打包分发）。"""
 
-from __future__ import annotations
-
 from pathlib import Path
 
 from fastapi import FastAPI

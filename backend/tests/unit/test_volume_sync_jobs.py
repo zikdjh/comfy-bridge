@@ -1,7 +1,5 @@
 """模型卷同步作业状态机：部分文件失败必须报 error，不能被 done 掩盖（UI-18）。"""
 
-from __future__ import annotations
-
 import shutil
 import uuid
 from pathlib import Path

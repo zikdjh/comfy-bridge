@@ -15,8 +15,6 @@ pid，就绪归属用「拉起前端口为空 + 首个占用进程的命令行�
 启动日志落 ~/.comfybridge/local_comfyui.log，状态接口可回传尾部排错。
 """
 
-from __future__ import annotations
-
 import contextlib
 import functools
 import json

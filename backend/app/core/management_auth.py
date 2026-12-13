@@ -14,8 +14,6 @@
 - 写操作与所有被拒请求（401/403）会写审计记录，见 ``app/core/audit.py``。
 """
 
-from __future__ import annotations
-
 import base64
 import binascii
 import hmac

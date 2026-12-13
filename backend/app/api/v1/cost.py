@@ -11,8 +11,6 @@
 - GET /export CSV 导出（明细流水 / 聚合），utf-8-sig 兼容 Excel 直接打开
 """
 
-from __future__ import annotations
-
 import csv
 import io
 from datetime import UTC, datetime

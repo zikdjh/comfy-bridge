@@ -5,8 +5,6 @@
 `resync`，由前端回退到 React Query 全量刷新。
 """
 
-from __future__ import annotations
-
 import asyncio
 import copy
 import json

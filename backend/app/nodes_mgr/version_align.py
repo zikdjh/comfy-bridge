@@ -11,8 +11,6 @@
   经 deploy 的一次性收尾回调（set_finish_sink）拿到真实结局；留痕失败不影响对齐本身。
 """
 
-from __future__ import annotations
-
 import json
 import re
 import subprocess

@@ -9,8 +9,6 @@ SPA，因此确认必须由后端拦截层完成：首次把某工作流分流�
 确认标记，不落任何隐私状态，保持无状态、可多实例部署。
 """
 
-from __future__ import annotations
-
 from ..core.config import get_settings
 
 # 请求头名与大小写无关；值为 "1" / "true" / "yes" 均视为已确认。

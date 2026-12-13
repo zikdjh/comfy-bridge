@@ -1,7 +1,5 @@
 """x-bridge-workflow-name 头兜底取名：API 直提交无 extra_data 时记录可读的工作流名。"""
 
-from __future__ import annotations
-
 from fastapi import Request
 
 from app.proxy.prompt_submit import _extract_workflow_name, _workflow_name_fallback

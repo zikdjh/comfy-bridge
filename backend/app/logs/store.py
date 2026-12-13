@@ -3,8 +3,6 @@
 规划文档 §4 requests 表的最小子集（时间线/输出表随 Modal 执行通道一并接入）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 import json

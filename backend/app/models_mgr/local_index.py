@@ -6,8 +6,6 @@
 任一命中即视为本地存在；60s 缓存，本地扫描失败时返回空（退化为不做判定）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import logging
 import time

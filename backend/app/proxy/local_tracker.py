@@ -11,8 +11,6 @@
 互补（共用同一状态机，终态之后的重复回写被忽略）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import logging
 

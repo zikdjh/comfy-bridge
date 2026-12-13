@@ -1,5 +1,7 @@
-const evidence =
-  "C:/Users/z2351/.codex/visualizations/2026/10/15/01a13d51-a08d-7370-85c3-888b64255c42/ego/comfy-bridge-web-20261018";
+// 路径口径：一律相对仓库根（在仓库根执行），需要外置时用 CB_EVIDENCE_DIR 覆盖。
+const repoRoot = process.env.CB_REPO_ROOT ?? process.cwd();
+const evidence = process.env.CB_EVIDENCE_DIR ?? `${repoRoot}/tmp/web-fulltest-evidence`;
+await (await import("node:fs/promises")).mkdir(evidence, { recursive: true });
 const task = await taskSpace(1);
 const page = task.page("p1");
 const shots = [];

@@ -7,8 +7,6 @@
 JobStore；进程重启后运行态收敛为 interrupted，不自动重放远端变更。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import time

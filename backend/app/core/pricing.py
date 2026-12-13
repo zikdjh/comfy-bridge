@@ -9,8 +9,6 @@
 运行容器计时，因此不计入「每小时运行成本」。
 """
 
-from __future__ import annotations
-
 import re
 
 # 参考单价：$/GPU/小时（单卡）

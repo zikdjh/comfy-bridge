@@ -21,8 +21,6 @@
 - POST /api/v1/volume/downloads/{id}/cancel
 """
 
-from __future__ import annotations
-
 import asyncio
 import re
 import tempfile

@@ -10,8 +10,6 @@
   区间总量不受影响；仅支持完整 UTC 月（与账单 cycle 语义一致）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import re
 from datetime import UTC, datetime

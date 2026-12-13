@@ -66,7 +66,7 @@
 
 <header class="hero">
   <h1>ComfyBridge 前端界面规划</h1>
-  <p>管理控制台（React + AntD 5）· 全局布局 · 7 个页面逐页设计 · 组件清单 · 数据流</p>
+  <p>管理控制台（React 19 + AntD 6）· 全局布局 · 7 个页面逐页设计 · 组件清单 · 数据流</p>
   <div class="meta">版本 v0.1 · 2026-09-25 · 对应规划文档 §6 的深化，页面文件结构见其 §7 目录树</div>
 </header>
 
@@ -87,7 +87,7 @@
   <div class="card">
     <ul class="tight">
       <li><strong>控制台只做"运维"，不做出图</strong>：生成仍用原版 ComfyUI 界面（经桥接器 :8189 代理）。本控制台是路由、同步、模型、日志的驾驶舱，两者通过顶栏"前往出图界面"互通——避免把控制台做成第二个 ComfyUI。</li>
-      <li><strong>表格优先、信息密度高</strong>：用户是开发者本人，AntD 5 密集表格 + 抽屉详情，不做营销式大卡片。</li>
+      <li><strong>表格优先、信息密度高</strong>：用户是开发者本人，AntD 6 密集表格 + 抽屉详情，不做营销式大卡片。</li>
       <li><strong>一切异步操作任务化</strong>：同步/重建/上传/导入统一走 sync_jobs + SSE，前端用统一的 JobDrawer 展示进度与日志，不出现"无反馈等待"。</li>
       <li><strong>后端标签贯穿全局</strong>：<span class="tag-local">本地</span> / <span class="tag-cloud">云端</span> 两种 Tag 色在所有页面保持一致（本地=绿、云端=蓝紫），扫一眼即知执行位置。</li>
       <li><strong>实时但可降级</strong>：SSE 实时刷新是增强，不是依赖；断线时页面仍可手动刷新查询（列表页均直接 GET）。</li>
@@ -129,7 +129,7 @@
     <table>
       <thead><tr><th style="width:24%">项</th><th>约定</th></tr></thead>
       <tbody>
-        <tr><td>主题</td><td>AntD 5 ConfigProvider：<code>zh_CN</code>、主色 <code>#4f5be8</code>、紧凑密度（<code>size="small"</code> 表格）；主题三态已完成：双套语义 token 色板 + <code>darkAlgorithm</code>，设置页「界面主题」分段选择（跟随系统 / 亮色 / 暗色），localStorage 持久化，「跟随系统」实时响应 <code>prefers-color-scheme</code> 变化</td></tr>
+        <tr><td>主题</td><td>AntD 6 ConfigProvider：<code>zh_CN</code>、主色 <code>#4f5be8</code>、紧凑密度（<code>size="small"</code> 表格）；主题三态已完成：双套语义 token 色板 + <code>darkAlgorithm</code>，设置页「界面主题」分段选择（跟随系统 / 亮色 / 暗色），localStorage 持久化，「跟随系统」实时响应 <code>prefers-color-scheme</code> 变化</td></tr>
         <tr><td>语义色</td><td>本地=green / 云端=geekblue / 冲突=orange / 错误=red / 同步完成=green；成功标准："任何页面截一张图，不用看文字就能分清本地与云端"</td></tr>
         <tr><td>时间显示</td><td>相对时间（3 分钟前）+ 悬停绝对时间；耗时用 <code>1.2s / 1m42s</code> 格式</td></tr>
         <tr><td>金额</td><td>统一 <code>$0.0184</code> 四位小数；聚合页两位小数</td></tr>

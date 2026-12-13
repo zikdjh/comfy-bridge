@@ -12,8 +12,6 @@ prompt_submit 提前应答 200 + 桥接 prompt_id 后，本模块接力完成：
 与提交应答一致，前端无感知。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import json

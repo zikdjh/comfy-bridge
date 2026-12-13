@@ -5,8 +5,6 @@ bridge.rules 自定义链非空时替换内置 gen_type/size 两步。CRUD 用�
 GET/PUT（整链替换），行级增删改由设置页在内存完成后一次提交。
 """
 
-from __future__ import annotations
-
 from fastapi import APIRouter, HTTPException
 from pydantic import BaseModel
 

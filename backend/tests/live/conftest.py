@@ -18,8 +18,6 @@
 3. 凭证、路径与工作流不进测试输入，用户工作流只从 ``CB_LIVE_FIXTURE_JSON`` 读取。
 """
 
-from __future__ import annotations
-
 import json
 import os
 from dataclasses import dataclass

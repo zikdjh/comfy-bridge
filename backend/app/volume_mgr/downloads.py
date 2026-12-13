@@ -8,8 +8,6 @@
 - 下载目标目录与文件名的合法性在创建时校验（拒绝穿越 / 非 http(s) 链接）。
 """
 
-from __future__ import annotations
-
 import asyncio
 import contextlib
 import re

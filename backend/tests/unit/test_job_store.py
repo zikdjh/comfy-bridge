@@ -1,7 +1,5 @@
 """作业状态存储接缝（P2-2）：默认内存实现的语义与业务模块接入。"""
 
-from __future__ import annotations
-
 import asyncio
 import copy
 import sqlite3

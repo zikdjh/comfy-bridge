@@ -4,8 +4,6 @@
 兼容性已对本版 ComfyUI server.py 验证：接受规范小写 UUID）→ 图快照 + 落库 → 转发执行。
 """
 
-from __future__ import annotations
-
 import contextlib
 import json
 import time

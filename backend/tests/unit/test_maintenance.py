@@ -1,7 +1,5 @@
 """可靠性 R2：在线备份、恢复校验、保留清理与路径边界。"""
 
-from __future__ import annotations
-
 import asyncio
 import json
 import os

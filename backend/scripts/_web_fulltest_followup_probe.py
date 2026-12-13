@@ -4,9 +4,8 @@ This probe validates remaining API boundaries and current operational state.
 It does not submit a prompt, mutate configuration, or start local inference.
 """
 
-from __future__ import annotations
-
 import json
+import os
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -15,10 +14,11 @@ import httpx
 
 BASE = "http://127.0.0.1:18189"
 FRONTEND = "http://localhost:15173"
-EVIDENCE = Path(
-    r"C:\Users\z2351\.codex\visualizations\2026\10\15\01a13d51-a08d-7370-85c3-888b64255c42"
-    r"\ego\comfy-bridge-web-20261018\followup-api-probe.json"
-)
+# 路径口径：本文件在 backend/scripts/，parents[2] 即仓库根；证据目录可用 CB_EVIDENCE_DIR 覆盖。
+ROOT = Path(__file__).resolve().parents[2]
+EVIDENCE_DIR = Path(os.environ.get("CB_EVIDENCE_DIR") or ROOT / "tmp" / "web-fulltest-evidence")
+EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
+EVIDENCE = EVIDENCE_DIR / "followup-api-probe.json"
 
 
 def body_excerpt(response: httpx.Response) -> object:

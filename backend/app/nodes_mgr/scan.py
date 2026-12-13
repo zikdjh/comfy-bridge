@@ -3,8 +3,6 @@
 目录型节点包取 git remote+commit、requirements.txt 与启停状态；单文件节点单独登记。
 """
 
-from __future__ import annotations
-
 import subprocess
 from pathlib import Path
 

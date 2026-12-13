@@ -6,8 +6,6 @@ PUT 校验后把 local/bridge/modal 三节整体写回 ~/.comfybridge/config.tom
 显式 null=清除。
 """
 
-from __future__ import annotations
-
 import asyncio
 import glob
 import re

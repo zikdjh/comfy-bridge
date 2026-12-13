@@ -1,7 +1,5 @@
 """统一事件总线与 SSE 端点（P1-5）单测：单调 ID、回放、缺口与任务事件。"""
 
-from __future__ import annotations
-
 from collections import deque
 
 import pytest

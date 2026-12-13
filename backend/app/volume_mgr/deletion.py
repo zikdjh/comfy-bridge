@@ -12,8 +12,6 @@
 并且不会递归删除 ``.trash`` 本身或非回收站路径。
 """
 
-from __future__ import annotations
-
 import asyncio
 import json
 import logging

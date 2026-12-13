@@ -9,8 +9,6 @@
 - 任何失败静默降级，不抛异常、不阻塞调用方（启动路径友好）。
 """
 
-from __future__ import annotations
-
 import json
 import logging
 import time

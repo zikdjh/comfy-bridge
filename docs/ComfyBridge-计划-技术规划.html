@@ -420,8 +420,8 @@ nodes:
   <div class="card">
     <h3>6.1 技术选型</h3>
     <dl class="kvs">
-      <dt>构建</dt><dd>Vite + React 18 + TypeScript</dd>
-      <dt>UI 组件</dt><dd>Ant Design 5（表格/表单密度高，适合控制台）</dd>
+      <dt>构建</dt><dd>Vite 8 + React 19 + TypeScript 7</dd>
+      <dt>UI 组件</dt><dd>Ant Design 6（表格/表单密度高，适合控制台）</dd>
       <dt>数据层</dt><dd>TanStack Query（服务端状态）+ SSE 原生 EventSource（Zustand 于 2026-09-27 依赖清理中移除：全程未用）</dd>
       <dt>路由</dt><dd>React Router（/ /routing /nodes /workflows /models /volume /media /cost /logs /settings；basename 跟随 vite base——dev 为 <code>/</code>，wheel 嵌入构建为 <code>/bridge/</code>）</dd>
       <dt>图表</dt><dd>ECharts（成本曲线、耗时分布、节点差异矩阵）</dd>
@@ -520,7 +520,7 @@ nodes:
 │     ├─ compat/                     # 兼容性矩阵：上游源码指纹夹具 × 逐版本协议断言（2026-10-03）
 │     ├─ integration/                # mocks/comfyui_fake.py 全端点行为矩阵 + 同步冲突
 │     └─ live/                       # @pytest.mark.live 真实两端联调冒烟
-├─ frontend/                         # React 控制台（pnpm + Vite + TS + AntD 5）
+├─ frontend/                         # React 控制台（pnpm + Vite + TS + AntD 6）
 │  ├─ package.json  vite.config.ts  tsconfig.json  index.html
 │  ├─ .env.development               # 开发代理：/api → http://127.0.0.1:8189
 │  └─ src/

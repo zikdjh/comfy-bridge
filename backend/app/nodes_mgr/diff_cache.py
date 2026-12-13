@@ -9,8 +9,6 @@
 时间戳用 wall clock 毫秒（新鲜度判定须跨进程成立），对外输出 ISO 秒级时间戳供前端展示。
 """
 
-from __future__ import annotations
-
 import copy
 import json
 import logging

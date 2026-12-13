@@ -1,7 +1,5 @@
 """模型分块上传 API：会话、断点查询、分块写入、收尾与清理。"""
 
-from __future__ import annotations
-
 from fastapi import APIRouter, HTTPException, Request
 from pydantic import BaseModel
 

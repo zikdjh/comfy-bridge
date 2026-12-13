@@ -1,7 +1,5 @@
 """卷内移动 / URL 下载作业的持久化与重启边界。"""
 
-from __future__ import annotations
-
 import shutil
 import uuid
 from pathlib import Path

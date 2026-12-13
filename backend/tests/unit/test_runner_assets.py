@@ -1,7 +1,5 @@
 """runner_assets 双布局解析：仓库布局优先，wheel 安装回落包内副本。"""
 
-from __future__ import annotations
-
 from pathlib import Path
 
 from app import runner_assets

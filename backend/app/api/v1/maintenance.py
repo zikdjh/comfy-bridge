@@ -1,7 +1,5 @@
 """用户数据备份、恢复与保留策略接口。"""
 
-from __future__ import annotations
-
 import sqlite3
 import uuid
 import zipfile

@@ -14,8 +14,6 @@ on_budget_exceed 回落本地（并告警）或拒绝执行。决策留痕 rule_
 仪表盘横幅读 summary.budget.exceeded。
 """
 
-from __future__ import annotations
-
 import asyncio
 import json
 from datetime import datetime

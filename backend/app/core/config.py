@@ -4,8 +4,6 @@
 字段与 backend/config.example.toml 保持一致。
 """
 
-from __future__ import annotations
-
 import os
 import tomllib
 from functools import lru_cache

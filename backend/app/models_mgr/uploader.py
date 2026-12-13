@@ -15,8 +15,6 @@
 由网关负责 SDK 客户端、错误分类与超时边界。
 """
 
-from __future__ import annotations
-
 import asyncio
 import hashlib
 import json

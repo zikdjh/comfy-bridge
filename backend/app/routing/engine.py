@@ -12,8 +12,6 @@ bridge.on_modal_unavailable 策略回退本地（fallback_local）或拒绝（re
 （cost.budget_state，调用方传入）时按 bridge.on_budget_exceed 回落本地或拒绝。
 """
 
-from __future__ import annotations
-
 import uuid
 from dataclasses import dataclass, field
 from pathlib import Path

@@ -6,8 +6,6 @@
 - 未出现在 directions 中的键保持原值；推送/拉取不到的键计入 skipped，不静默丢弃。
 """
 
-from __future__ import annotations
-
 from collections.abc import Mapping
 
 # 键名含这些片段（不区分大小写）的值视为凭证类：API 回显一律掩码（红线），推拉仍用真实值
